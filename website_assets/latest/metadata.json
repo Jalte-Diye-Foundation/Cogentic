@@ -1,12 +1,13 @@
 {
-  "date": "2026-12-09",
-  "theme": "Peace & Justice",
-  "event_name": "General Awareness",
-  "quote": "Breathing the same air is the first act of peace.",
-  "explanation": "Notice it and be grateful.",
-  "long_explanation": "Peace is tested in the small moments, not the speeches.\n\nDisagreements are natural in any community, but how we respond to them determines whether we grow apart or grow closer.\n\nJalte Diye Foundation focuses on community dialogue because lasting solutions come when people sit face-to-face and find common ground.\n\nReach out to mend a small misunderstanding with a friend, coworker, or neighbor today.",
-  "caption": "Peace is tested in the small moments, not the speeches.\n\nDisagreements are natural in any community, but how we respond to them determines whether we grow apart or grow closer.\n\nJalte Diye Foundation focuses on community dialogue because lasting solutions come when people sit face-to-face and find common ground.\n\nReach out to mend a small misunderstanding with a friend, coworker, or neighbor today.\n\n#CommunityHarmony #EmpathyFirst #PeacefulCoexistence #SocialEducation",
+  "date": "2026-12-10",
+  "theme": "Foundation Events",
+  "event_name": "Human Rights Day",
+  "quote": "Rights are not favours they are the floor of human dignity. No government grants them; every person is born already holding them.",
+  "explanation": "Observing Human Rights Day.",
+  "long_explanation": "A day of observance should lead to an honest conversation.\n\nDisagreements are natural in any community, but how we respond to them determines whether we grow apart or grow closer.\n\nJalte Diye Foundation focuses on community dialogue because lasting solutions come when people sit face-to-face and find common ground.\n\nReach out to mend a small misunderstanding with a friend, coworker, or neighbor today.",
+  "caption": "A day of observance should lead to an honest conversation.\n\nDisagreements are natural in any community, but how we respond to them determines whether we grow apart or grow closer.\n\nJalte Diye Foundation focuses on community dialogue because lasting solutions come when people sit face-to-face and find common ground.\n\nReach out to mend a small misunderstanding with a friend, coworker, or neighbor today.\n\n#HumanRightsDay #CommunityHarmony #EmpathyFirst #PeacefulCoexistence #SocialEducation",
   "hashtags": [
+    "#HumanRightsDay",
     "#CommunityHarmony",
     "#EmpathyFirst",
     "#PeacefulCoexistence",
@@ -14,5 +15,5 @@
   ],
   "image": "latest/poster.jpg",
   "source": "Cogentic AI",
-  "event": null
+  "event": "Human Rights Day"
 }
